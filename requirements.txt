@@ -1,0 +1,5 @@
+pandas 
+pygments
+gensim
+streamlit
+numpy
