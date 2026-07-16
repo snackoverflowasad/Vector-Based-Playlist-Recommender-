@@ -1,5 +1,3 @@
-pandas 
-pygments
+pandas
 gensim
 streamlit
-numpy
