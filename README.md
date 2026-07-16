@@ -2,6 +2,8 @@
 
 A professional Streamlit-based collaborative recommendation application that trains a Word2Vec model on song sequences. The system supports raw text files containing token sequences, as well as CSV exports directly from Spotify playlists. It automatically cleans and maps metadata (Song Name, Singer/Artist) into dense embeddings to provide accurate, real-time song recommendations.
 
+**Live Application**: [musicrecommendersystem.streamlit.app](https://musicrecommendersystem.streamlit.app/)
+
 ---
 
 ## Features
